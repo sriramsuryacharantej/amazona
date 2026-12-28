@@ -151,16 +151,3 @@ resource "aws_eks_node_group" "amazona_nodes" {
     aws_iam_role_policy_attachment.node_ecr_policy,
   ]
 }
-
-# --- Outputs ---
-output "cluster_name" {
-  value = aws_eks_cluster.amazona.name
-}
-
-output "cluster_endpoint" {
-  value = aws_eks_cluster.amazona.endpoint
-}
-
-output "kubeconfig_command" {
-  value = "aws eks update-kubeconfig --region ${var.aws_region} --name ${aws_eks_cluster.amazona.name}"
-}
