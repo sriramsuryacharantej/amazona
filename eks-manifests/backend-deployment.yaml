@@ -1,4 +1,4 @@
-apiVersion: apps/v1
+﻿apiVersion: apps/v1
 kind: Deployment
 metadata:
   name: backend-deployment
@@ -16,7 +16,7 @@ spec:
     spec:
       containers:
       - name: backend
-        image: sridavid/react-node-demo:backend
+        image: tejnandyala/amazona-backend:latest
         imagePullPolicy: Always
         ports:
         - containerPort: 5000

@@ -1,4 +1,4 @@
-apiVersion: apps/v1
+﻿apiVersion: apps/v1
 kind: Deployment
 metadata:
   name: frontend-deployment
@@ -16,7 +16,7 @@ spec:
     spec:
       containers:
       - name: frontend
-        image: sridavid/react-node-demo:frontend
+        image: tejnandyala/amazona-frontend:latest
         imagePullPolicy: Always
         ports:
         - containerPort: 80
@@ -34,4 +34,4 @@ spec:
   - protocol: TCP
     port: 80
     targetPort: 80
-  type: ClusterIP
+  type: LoadBalancer
